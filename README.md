@@ -24,7 +24,7 @@ IDE Tested On: IntelliJ IDEA / Eclipse / VS Code
 Version Control: Git & GitHub
 
 ## 🚀 How to Run
-git clone https://github.com/YourUsername/Task-6-Java-GUI-ToDo-App.git
+git clone https://github.com/ShraddhaVerma5/Task-6-Java-GUI-ToDo-App..git
 cd Task-6-Java-GUI-ToDo-App
 Open the project in your preferred Java IDE.
 Run ToDoApp.java from the editor or terminal.
